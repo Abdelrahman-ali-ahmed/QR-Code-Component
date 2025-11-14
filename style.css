@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #cdd9ee;
+  padding: 1rem;
+}
+
+/* ==== Card ==== */
+
+.card {
+  width: 100%;
+  max-width: 330px;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+
+.card h1 {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  color: hsl(218, 44%, 22%);
+}
+
+.card p {
+  font-size: 1rem;
+  color: hsl(220, 15%, 55%);
+  padding: 0 0.5rem;
+}
+
+/* ==== Footer ==== */
+
+.attribution {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.attribution a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
